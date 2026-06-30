@@ -1,0 +1,6 @@
+{
+  "name": "Simulador MCMV",
+  "description": "Simulador avançado do Minha Casa Minha Vida (MCMV) e de planejamento financeiro baseado nas regras vigentes de 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
